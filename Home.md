@@ -22,8 +22,7 @@ The following example refers to a simple and streamlined sample of how this obje
                   `.Add('Stok'  , 40)`
                   `.Add('Yazarlar'`
                       `,NewXML`
-                      `.Add('Yazar', 'Marco CANTU')`
-                      `)`
+                      `.Add('Yazar', 'Marco CANTU')`                      `)`
                   `)`
               `.Add('Kitap', [ 'ID="1001"', 'Indirimli="Evet"' ]`
                   `,NewXML`
