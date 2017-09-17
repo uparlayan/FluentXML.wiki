@@ -3,7 +3,13 @@ Welcome to the FluentXML wiki!
 This unit demonstrates how we can produce an XML document in Object Pascal with a simple way of using the fluent design pattern and is offered to community service for this purpose.
 
 The following example refers to a simple and streamlined sample of how this object can be used.
-`procedure TForm1.Button2Click(Sender: TObject);
+
+implementation
+
+uses
+  XML_;
+
+procedure TForm1.Button2Click(Sender: TObject);
 var
   XML: TXML2;
 begin
@@ -50,4 +56,4 @@ begin
   finally
     FreeAndNil(XML);
   end;
-end;`
+end;
